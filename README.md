@@ -21,3 +21,11 @@
 В меню девять блюд. В конструкторе можно выбрать три вида роллов, рассмотреть сет со всех сторон и увидеть его стоимость. Корзина и избранное сохраняются в браузере. Оформление заказа работает в демо-режиме без оплаты.
 
 **[Собрать сет в 3D](https://adibasik.github.io/portfolio/koma/#set)** · [Открыть меню](https://adibasik.github.io/portfolio/koma/#menu) · [Исходный код](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/koma)
+
+## Order Desk
+
+[![Демонстрация Telegram-бота и панели флориста](./order-desk.webp)](https://adibasik.github.io/portfolio/desk/)
+
+Клиент выбирает букет, место и время самовывоза. Бот назначает флориста и уведомляет клиента о готовности. В браузере можно пройти обе роли, посмотреть журнал и выгрузить заказы в CSV. Демо хранит данные в IndexedDB. Отдельная версия для Telegram написана на Python и использует SQLite.
+
+**[Смотреть автопоказ](https://adibasik.github.io/portfolio/desk/)** · [Попробовать вручную](https://adibasik.github.io/portfolio/desk/?manual) · [Код бота](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/desk/bot)
