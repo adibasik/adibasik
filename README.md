@@ -14,27 +14,10 @@
 - **Дизайн** — карточки товаров, обложки и инфографика для маркетплейсов.
 - **Видео и 3D** — монтаж роликов, титры, 3D-модели и визуализации товаров.
 
-## Избранные проекты
+## KOMA Sushi Club
 
-<table>
-  <tr>
-    <td width="160"><a href="https://adibasik.github.io/portfolio/#rw"><img src="./rw.png" width="160" alt="RW Toolkit"></a></td>
-    <td><strong><a href="https://github.com/adibasik/adibasik.github.io">RW Toolkit</a></strong>　<sub>Веб-приложение</sub><br>Калькуляторы для рынка и обменника. Подбирают цену за предмет и показывают прибыль.</td>
-  </tr>
-  <tr>
-    <td width="160"><a href="https://adibasik.github.io/portfolio/#auto"><img src="./auto.png" width="160" alt="Auto Command"></a></td>
-    <td><strong><a href="https://github.com/adibasik/auto-command">Auto Command</a></strong>　<sub>Автоматизация</sub><br>Планировщик сообщений и команд с независимыми таймерами.</td>
-  </tr>
-  <tr>
-    <td width="160"><a href="https://adibasik.github.io/portfolio/#moon"><img src="./moon.png" width="160" alt="Moonshine"></a></td>
-    <td><strong><a href="https://github.com/adibasik/moonshine-1.21.1">Moonshine</a></strong>　<sub>Интерфейс</sub><br>Настройка цветов и виджетов с предпросмотром изменений.</td>
-  </tr>
-  <tr>
-    <td width="160"><a href="https://adibasik.github.io/portfolio/#farm"><img src="./farm.png" width="160" alt="FarmLink"></a></td>
-    <td><strong><a href="https://github.com/adibasik/FarmLink">FarmLink</a></strong>　<sub>Переподключение</sub><br>Автоматический возврат на сервер и продолжение работы после обрыва связи.</td>
-  </tr>
-  <tr>
-    <td width="160"><a href="https://adibasik.github.io/portfolio/#tape"><img src="./tape.png" width="160" alt="TapeMouse"></a></td>
-    <td><strong><a href="https://github.com/adibasik/tape-mouse">TapeMouse</a></strong>　<sub>Управление</sub><br>Удержание клавиши и повторные нажатия с заданным интервалом.</td>
-  </tr>
-</table>
+[![Демонстрационный сайт суши-бара KOMA](./koma.webp)](https://adibasik.github.io/portfolio/koma/)
+
+В меню девять блюд. В конструкторе можно выбрать три вида роллов, рассмотреть сет со всех сторон и увидеть его стоимость. Корзина и избранное сохраняются в браузере. Оформление заказа работает в демо-режиме без оплаты.
+
+**[Собрать сет в 3D](https://adibasik.github.io/portfolio/koma/#set)** · [Открыть меню](https://adibasik.github.io/portfolio/koma/#menu) · [Исходный код](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/koma)
