@@ -1,10 +1,18 @@
-<a href="https://adibasik.github.io/portfolio/"><img src="./banner.png" width="100%" alt="adibasik — Java, Fabric и JavaScript"></a>
+<a href="https://adibasik.github.io/portfolio/"><img src="./banner.png" width="100%" alt="adibasik — разработка, дизайн, видео и 3D с помощью ИИ"></a>
 
 <p align="center">
-  <strong><a href="https://adibasik.github.io/portfolio/">Открыть портфолио ↗</a></strong>　 · 　<a href="https://adibasik.github.io/portfolio/#projects">Попробовать демо</a>　 · 　<a href="https://adibasik.github.io/portfolio/#ideas">Идеи</a>
+  <strong><a href="https://adibasik.github.io/portfolio/">Открыть портфолио ↗</a></strong>　 · 　<a href="https://adibasik.github.io/portfolio/#services">Услуги</a>　 · 　<a href="https://adibasik.github.io/portfolio/#projects">Попробовать демо</a>
 </p>
 
-Пишу моды для Minecraft на Java и собираю веб-инструменты на JavaScript. В портфолио можно настроить игровой интерфейс, запустить таймер команд или рассчитать цены для рынка прямо в браузере.
+**Во всех проектах я использую ИИ.** С его помощью пишу и проверяю код, создаю изображения, готовлю материалы для монтажа и 3D-сцен.
+
+## Чем могу помочь
+
+- **Сайты и приложения** — лендинги, каталоги, портфолио и интерактивные инструменты.
+- **Боты и автоматизация** — боты для Telegram и других платформ, приём заявок, уведомления и обмен данными между сервисами.
+- **Базы данных** — проектирование, загрузка и поиск данных, подключение к сайтам и ботам.
+- **Дизайн** — карточки товаров, обложки и инфографика для маркетплейсов.
+- **Видео и 3D** — монтаж роликов, титры, 3D-модели и визуализации товаров.
 
 ## Избранные проекты
 
