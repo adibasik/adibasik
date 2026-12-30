@@ -14,6 +14,14 @@
 - **Дизайн** — карточки товаров, обложки и инфографика для маркетплейсов.
 - **Видео и 3D** — монтаж роликов, титры, 3D-модели и визуализации товаров.
 
+## FORMA · 3D-студия карточек
+
+[![Студия FORMA с объёмной моделью наушников](./forma.webp)](https://adibasik.github.io/portfolio/forma/?tour)
+
+Одна сцена даёт три карточки для маркетплейса. В студии можно повернуть товар, настроить свет и материалы, отредактировать характеристики или добавить своё фото. Экспорт в PNG, JPG, ZIP и анимированный WebP.
+
+**[Смотреть автопоказ](https://adibasik.github.io/portfolio/forma/?tour)** · [Создать карточку](https://adibasik.github.io/portfolio/forma/?manual) · [Исходный код](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/forma)
+
 ## KOMA Sushi Club
 
 [![Демонстрационный сайт суши-бара KOMA](./koma.webp?v=2)](https://adibasik.github.io/portfolio/koma/?tour)
