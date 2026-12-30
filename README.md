@@ -16,15 +16,15 @@
 
 ## FORMA · 3D-студия карточек
 
-[![Студия FORMA с объёмной моделью наушников](./forma.webp)](https://adibasik.github.io/portfolio/forma/?tour)
+[![Студия FORMA с объёмной моделью наушников](./forma.webp?v=9)](https://adibasik.github.io/portfolio/forma/?tour)
 
-Одна сцена даёт три карточки для маркетплейса. В студии можно повернуть товар, настроить свет и материалы, отредактировать характеристики или добавить своё фото. Экспорт в PNG, JPG, ZIP и анимированный WebP.
+Одна сцена даёт три карточки для маркетплейса. В студии можно выбрать один из трёх макетов, повернуть товар, настроить свет и материалы, отредактировать характеристики или добавить своё фото. Экспорт в PNG, JPG, ZIP и анимированный WebP.
 
 **[Смотреть автопоказ](https://adibasik.github.io/portfolio/forma/?tour)** · [Создать карточку](https://adibasik.github.io/portfolio/forma/?manual) · [Исходный код](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/forma)
 
 ## KOMA Sushi Club
 
-[![Демонстрационный сайт суши-бара KOMA](./koma.webp?v=2)](https://adibasik.github.io/portfolio/koma/?tour)
+[![Демонстрационный сайт суши-бара KOMA](./koma.webp?v=9)](https://adibasik.github.io/portfolio/koma/?tour)
 
 В меню девять блюд. В конструкторе можно выбрать три вида роллов, рассмотреть сет со всех сторон и увидеть его стоимость. Корзина и избранное сохраняются в браузере. Оформление заказа работает в демо-режиме без оплаты.
 
@@ -32,7 +32,7 @@
 
 ## Order Desk
 
-[![Демонстрация чата, таблицы Excel и уведомления владельцу](./order-desk.webp?v=2)](https://adibasik.github.io/portfolio/desk/?tour)
+[![Демонстрация чата, таблицы Excel и уведомления владельцу](./order-desk.webp?v=9)](https://adibasik.github.io/portfolio/desk/?tour)
 
 Бот принимает заказ на букет, добавляет строку в Excel и уведомляет владельца. Когда флорист отмечает букет готовым, клиент получает сообщение. В демо можно скачать таблицу в XLSX или CSV. Данные хранятся в браузере. Отдельная версия для Telegram работает на Python и SQLite.
 
