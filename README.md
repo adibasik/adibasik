@@ -16,16 +16,16 @@
 
 ## KOMA Sushi Club
 
-[![Демонстрационный сайт суши-бара KOMA](./koma.webp)](https://adibasik.github.io/portfolio/koma/)
+[![Демонстрационный сайт суши-бара KOMA](./koma.webp?v=2)](https://adibasik.github.io/portfolio/koma/?tour)
 
 В меню девять блюд. В конструкторе можно выбрать три вида роллов, рассмотреть сет со всех сторон и увидеть его стоимость. Корзина и избранное сохраняются в браузере. Оформление заказа работает в демо-режиме без оплаты.
 
-**[Собрать сет в 3D](https://adibasik.github.io/portfolio/koma/#set)** · [Открыть меню](https://adibasik.github.io/portfolio/koma/#menu) · [Исходный код](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/koma)
+**[Смотреть автопоказ](https://adibasik.github.io/portfolio/koma/?tour)** · [Собрать сет в 3D](https://adibasik.github.io/portfolio/koma/#set) · [Открыть меню](https://adibasik.github.io/portfolio/koma/#menu) · [Исходный код](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/koma)
 
 ## Order Desk
 
-[![Демонстрация Telegram-бота и панели флориста](./order-desk.webp)](https://adibasik.github.io/portfolio/desk/)
+[![Демонстрация чата, таблицы Excel и уведомления владельцу](./order-desk.webp?v=2)](https://adibasik.github.io/portfolio/desk/?tour)
 
-Клиент выбирает букет, место и время самовывоза. Бот назначает флориста и уведомляет клиента о готовности. В браузере можно пройти обе роли, посмотреть журнал и выгрузить заказы в CSV. Демо хранит данные в IndexedDB. Отдельная версия для Telegram написана на Python и использует SQLite.
+Бот принимает заказ на букет, добавляет строку в Excel и уведомляет владельца. Когда флорист отмечает букет готовым, клиент получает сообщение. В демо можно скачать таблицу в XLSX или CSV. Данные хранятся в браузере. Отдельная версия для Telegram работает на Python и SQLite.
 
-**[Смотреть автопоказ](https://adibasik.github.io/portfolio/desk/)** · [Попробовать вручную](https://adibasik.github.io/portfolio/desk/?manual) · [Код бота](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/desk/bot)
+**[Смотреть автопоказ](https://adibasik.github.io/portfolio/desk/?tour)** · [Попробовать вручную](https://adibasik.github.io/portfolio/desk/?manual) · [Код бота](https://github.com/adibasik/adibasik.github.io/tree/main/portfolio/desk/bot)
